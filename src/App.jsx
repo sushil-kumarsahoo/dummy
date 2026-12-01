@@ -24,7 +24,7 @@ function App() {
         <button
           type="button"
           className="counter"
-          onClick={() => setCount((count) => count + 2)}
+          onClick={() => setCount((count) => count + 3)}
         >
           Count is {count}
         </button>
@@ -58,7 +58,7 @@ function App() {
           <svg className="icon" role="presentation" aria-hidden="true">
             <use href="/icons.svg#social-icon"></use>
           </svg>
-          <h2>Connect with us</h2>
+          <h2>Connect with sushil</h2>
           <p>Join the Vite community</p>
           <ul>
             <li>
